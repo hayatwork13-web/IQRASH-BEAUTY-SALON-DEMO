@@ -1,0 +1,6 @@
+{
+  "name": "IQRASH Beauty Salon",
+  "description": "Premium ladies beauty salon and bridal studio located in Latifabad, Hyderabad, Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

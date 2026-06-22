@@ -1,0 +1,327 @@
+/* 
+   IQRASH Beauty Salon - Style Sheet
+   Soft Pink Luxury Theme - Natural Tones Variation
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --bg-primary: #FFF8FA;
+  --bg-secondary: #FDEEF3;
+  --accent: #C77D8A;
+  --rose-gold: #D8A0B2;
+  --rose-gold-dark: #B97C90;
+  --text-main: #2D2D2D;
+  --highlight: #F7DCE6;
+  --white: #FFFFFF;
+  --font-serif: Georgia, serif;
+  --font-sans: 'Helvetica Neue', Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  color: var(--text-main);
+  background-color: var(--bg-primary);
+}
+
+body {
+  overflow-x: hidden;
+  line-height: 1.6;
+  background-color: var(--bg-primary);
+  color: var(--text-main);
+}
+
+/* Elegant Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--rose-gold);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
+}
+
+/* Typography Helpers - Natural Tones theme */
+.font-serif, .serif {
+  font-family: var(--font-serif);
+  font-style: italic;
+}
+.font-sans {
+  font-family: var(--font-sans);
+}
+
+/* Subtle CSS Background Lace/Flower Accents */
+.lace-bg {
+  background-color: var(--bg-primary);
+  background-image: radial-gradient(var(--highlight) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.wave-divider {
+  position: relative;
+  width: 100%;
+  height: 40px;
+  background-color: transparent;
+  background-image: radial-gradient(circle at 10px -5px, transparent 12px, var(--bg-secondary) 13px);
+  background-size: 20px 20px;
+}
+
+/* High-End Glassmorphism */
+.luxury-glass {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--highlight);
+}
+
+/* Premium Shadows, Borders & Transitions - Natural Tones Theme */
+.luxury-transition {
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.luxury-card, .card {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  background-color: var(--white);
+  border: 1px solid var(--highlight);
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(199, 125, 138, 0.05);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.luxury-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, var(--highlight), var(--rose-gold), var(--accent));
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.luxury-card:hover, .card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(199, 125, 138, 0.1);
+  border-color: var(--rose-gold);
+}
+
+.luxury-card:hover::before {
+  opacity: 1;
+}
+
+/* Natural Tones Hero Element styling */
+.hero-box {
+  background: linear-gradient(135deg, var(--bg-secondary) 0%, #fff 100%);
+  border: 1px solid var(--rose-gold) !important;
+}
+
+/* Soft Premium Buttons */
+.btn-primary {
+  background-color: var(--accent);
+  color: var(--white);
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(199, 125, 138, 0.15);
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(199, 125, 138, 0.3);
+  filter: brightness(1.03);
+}
+
+.btn-secondary, .btn-outline {
+  background-color: var(--white);
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.btn-secondary:hover, .btn-outline:hover {
+  background-color: var(--bg-secondary);
+  transform: translateY(-1px);
+}
+
+.btn-whatsapp {
+  background-color: #25D366;
+  color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(37, 211, 102, 0.15);
+  transition: all 0.3s ease;
+}
+
+.btn-whatsapp:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(37, 211, 102, 0.25);
+  filter: brightness(1.05);
+}
+
+/* WhatsApp Floating Button Styling */
+.whatsapp-float {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background-color: #25D366;
+  color: white;
+  border-radius: 50px;
+  text-align: center;
+  font-size: 30px;
+  box-shadow: 0 4px 20px rgba(37, 211, 102, 0.3);
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1) rotate(6deg);
+  box-shadow: 0 6px 25px rgba(37, 211, 102, 0.5);
+}
+
+.whatsapp-pulse {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: #25D366;
+  border-radius: 50%;
+  z-index: -1;
+  opacity: 0.5;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.5;
+  }
+  100% {
+    transform: scale(1.5);
+    opacity: 0;
+  }
+}
+
+/* Beautiful Elegant Decorative Badges & Tags */
+.luxury-badge {
+  background: var(--highlight);
+  color: var(--accent);
+  border: 1px solid rgba(199, 125, 138, 0.25);
+  letter-spacing: 0.1em;
+  font-weight: 600;
+  text-transform: uppercase;
+  border-radius: 20px;
+}
+
+.rating-pill {
+  background-color: var(--highlight);
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.stat-tag {
+  display: inline-block;
+  padding: 4px 10px;
+  background-color: var(--highlight);
+  border-radius: 6px;
+  font-size: 11px;
+  color: var(--accent);
+  font-weight: 500;
+}
+
+/* Smooth Interactive Elements */
+.tab-active {
+  background-color: var(--accent);
+  color: var(--white) !important;
+  box-shadow: 0 4px 12px rgba(199, 125, 138, 0.2);
+}
+
+/* Elegant Typography Splitting */
+.editorial-title {
+  position: relative;
+  display: inline-block;
+}
+
+.editorial-title::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--accent), transparent);
+}
+
+/* Interactive Consultation Calculator styling */
+.glass-panel {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.9) 0%, rgba(253, 238, 243, 0.6) 100%);
+  border: 1px solid rgba(216, 160, 178, 0.3);
+}
+
+/* Custom Notification Toast */
+.custom-toast {
+  position: fixed;
+  bottom: 110px;
+  right: 30px;
+  background-color: var(--accent);
+  color: white;
+  padding: 12px 24px;
+  border-radius: 50px;
+  box-shadow: 0 8px 30px rgba(199, 125, 138, 0.3);
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.5s cubic-bezier(0.19, 1, 0.22, 1);
+  pointer-events: none;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.custom-toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Testimonial mini layout class */
+.testimonial-mini {
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  font-size: 13px;
+  border: 1px solid var(--highlight);
+  box-shadow: 0 4px 12px rgba(199, 125, 138, 0.03);
+}
+
+/* Animation utilities for elements on scroll */
+.animate-fade-in {
+  opacity: 0;
+  transform: translateY(15px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.animate-fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
