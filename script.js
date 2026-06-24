@@ -131,7 +131,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     const customMsg = `Hello IQRASH Beauty Salon, I would like to book a Bridal consultation. I have customized a luxury pack containing the Bridal Signature Makeup suite${addonText}.%0AApprox%20Estimated%20Price:%20PKR%20${total.toLocaleString()}%0APlease let me know your availability for booking!`;
-    const finalUrl = `https://wa.me/923329990000?text=${customMsg}`;
+    const finalUrl = `https://wa.me/923329990159?text=${customMsg}`;
     
     bridalInquiryBtn.setAttribute('href', finalUrl);
   }
@@ -171,7 +171,7 @@ document.addEventListener('DOMContentLoaded', () => {
       let timeFormatted = time ? ` at ${time}` : '';
 
       const baseMessage = `Hello IQRASH Beauty Salon, I would like to book an appointment.%0A%0A👤 *Name*: ${encodeURIComponent(name)}%0A💅 *Desired Service*: ${encodeURIComponent(service)}${dateFormatted}${timeFormatted}%0A%0APlease confirm my appointment spot!`;
-      const finalUrl = `https://wa.me/923329990000?text=${baseMessage}`;
+      const finalUrl = `https://wa.me/923329990159?text=${baseMessage}`;
 
       // Open dynamic WhatsApp url
       window.open(finalUrl, '_blank');
